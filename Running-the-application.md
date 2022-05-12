@@ -1,4 +1,4 @@
-* Remark: The simulation program runs only on 64-bit Windows operating systems
+* Remark: The simulation software runs only on 64-bit Windows operating systems
 * To check if your Windows is compatible go to Start -> Settings -> System -> About -> System type
 * If you downloaded the software from the Google Drive you need to extract the downloaded file first
 * Open file named AgentSimulation
