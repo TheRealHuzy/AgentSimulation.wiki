@@ -6,7 +6,7 @@
 * The software should start in few seconds
 * Character movement is bound to a standard WASD setup
 * Camera rotation is bound to a mouse
-* All additional controls for simulation control are written and explained in virtual space to the right of the players initial spawn location.
+* All additional controls for simulation control are written and explained in virtual space to the right of the players initial spawn location
 * To exit the software simply press ESC on your keyboard
 
 Get back to [home page](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/wiki)
