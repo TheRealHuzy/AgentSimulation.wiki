@@ -1,4 +1,11 @@
+## Agent simulation in Unreal Engine
+
 ### Project description: 
    
    A desired number of agents fight by launching projectiles at each other on a simple plane world. The night and day cycle presents the time necessary for the health orbs which return an agent who picks it up to full health. Health orbs spawn on random predefined places on a level. Agents remember where they picked the orbs and will return to those same places ones their health gets low. All agents are also aware of the day and night cycle and will not return the the places they visited in hope of finding health until the next day comes. If an agent has a low heath he will avoid fighting until he replenishes his health.
 
+![Agents fighting 1](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/blob/main/pictures/01.PNG?raw=true)
+
+If you want to try it project is available for downloading on [this repository](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/tree/main/AgentSimulation) or on the [Google Drive](https://drive.google.com/drive/folders/1-57idJEcvtUtzoaqrPC2eceQZoKqLkwQ?usp=sharing)
+
+For additional information on how to run the project click HERE.
