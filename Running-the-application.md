@@ -1,5 +1,3 @@
-## Running the application
-
 * Remark: The simulation program runs only on 64-bit Windows operating systems
 * To check if your Windows is compatible go to Start -> Settings -> System -> About -> System type
 * If you downloaded the software from the Google Drive you need to extract the downloaded file first
@@ -10,3 +8,5 @@
 * Camera rotation is bound to a mouse
 * All additional controls for simulation control are written and explained in virtual space to the right of the players initial spawn location.
 * To exit the software simply press ESC on your keyboard
+
+Get back to [home page](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/wiki)
