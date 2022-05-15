@@ -10,4 +10,5 @@ If you want to try the project is available for downloading on [this repository]
 
 * For additional information on how to run the project click [HERE](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/wiki/Running-the-application).
 * For detailed project documentation check the [Simulacija u Unreal Enginu](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/blob/main/Simulacija%20u%20Unreal%20Enginu.pdf) document. Remark: It is written in Croatian.
-* Short video of a simulation can be watched [HERE](https://www.youtube.com/watch?v=mJs-o5roY-s&list=PLpC-WuF-K3WexKmDYCHh71K11ymhyBtkI&index=7) 
+* Short video of a simulation can be watched [HERE](https://www.youtube.com/watch?v=mJs-o5roY-s&list=PLpC-WuF-K3WexKmDYCHh71K11ymhyBtkI&index=7)
+* Other projects: [Teaching Unreal Engine](https://github.com/TheRealHuzy/TeachingUnrealEngine/wiki) & [VRGamePrototype](https://github.com/TheRealHuzy/VRGamePrototype/wiki)
