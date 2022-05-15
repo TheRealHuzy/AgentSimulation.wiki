@@ -6,7 +6,7 @@
 
 ![Agents fighting 1](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/blob/main/pictures/01.PNG?raw=true)
 
-If you want to try it project is available for downloading on [this repository](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/tree/main/AgentSimulation) or on the [Google Drive](https://drive.google.com/drive/folders/1-57idJEcvtUtzoaqrPC2eceQZoKqLkwQ?usp=sharing)
+If you want to try the project is available for downloading on [this repository](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/tree/main/AgentSimulation) or on the [Google Drive](https://drive.google.com/drive/folders/1-57idJEcvtUtzoaqrPC2eceQZoKqLkwQ?usp=sharing)
 
 * For additional information on how to run the project click [HERE](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/wiki/Running-the-application).
 * For detailed project documentation check the [Simulacija u Unreal Enginu](https://github.com/TheRealHuzy/ViseAgentniSustaviProjekt/blob/main/Simulacija%20u%20Unreal%20Enginu.pdf) document. Remark: It is written in Croatian.
